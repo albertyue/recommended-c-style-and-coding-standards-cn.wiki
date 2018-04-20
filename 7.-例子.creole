@@ -2,7 +2,7 @@
 
 {{{
 
-/*
+        /*
 	 * Determine if the sky is blue by checking that it isn't night.
 	 * CAVEAT: Only sometimes right.  May return TRUE when the answer
 	 * is FALSE.  Consider clouds, eclipses, short days.
