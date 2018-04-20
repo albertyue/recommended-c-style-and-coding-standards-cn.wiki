@@ -9,7 +9,7 @@
 	 * NOTE: Uses 'hour' from 'hightime.c'.  Returns 'int' for
 	 * compatibility with the old version.
 	 */
-		int				/* true or false */
+	int				/* true or false */
 	skyblue()
 	{
 		extern int	hour;		/* current hour of the day */
@@ -22,9 +22,9 @@
 	 * pointed to by nodep and return a pointer to it.
 	 * Return NULL if there is no last element.
 	 */
-		node_t *
+	node_t *
 	tail(nodep)
-		node_t	*nodep;			/* pointer to head of list */
+	node_t	*nodep;			/* pointer to head of list */
 	{
 		register node_t	*np;		/* advances to NULL */
 		register node_t	*lp;		/* follows one behind np */
