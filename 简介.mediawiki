@@ -1,4 +1,3 @@
-Welcome to the recommended-c-style-and-coding-standards-cn wiki!
 ==1. 简介 ==
 
 本文档修改于AT&T Indian Hill实验室内部成立的一个委员会的一份文档，旨在于建立一套通用的编码标准并推荐给Indian Hill社区。
