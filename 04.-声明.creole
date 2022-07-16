@@ -5,13 +5,13 @@
 指针修饰符{{{*}}}应该与变量名在一起，而不是与类型在一起。
 
 {{{
-char        *s, *t, *u;
+char *s, *t, *u;
 }}}
 
 替换
 
 {{{
-char*    s, t, u;
+char* s, t, u;
 }}}
 
 后者是错误的，因为实际上t和u并未如预期那样被声明为指针。
@@ -20,9 +20,9 @@ char*    s, t, u;
 
 {{{
 struct boat {
-    int        wllength;    /* water line length in meters */
-    int        type;        /* see below */
-    long        sailarea;    /* sail area in square mm */
+    int wllength;    /* water line length in meters */
+    int type;        /* see below */
+    long sailarea;    /* sail area in square mm */
 };
 
 /* defines for boat.type */
